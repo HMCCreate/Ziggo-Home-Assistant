@@ -6,7 +6,7 @@ Mushroom<br />
 card-mod<br />
 kiosk-mode<br />
 <br />
-<p>Paste it in the dashboard {}raw configuration editor.<br />
+<p>Paste the code in the dashboard {}raw configuration editor.<br />
 dashboard - edit - 3 dots right top - </p>
 
 <h2>Change the entity id's</h2>
