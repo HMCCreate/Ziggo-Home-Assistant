@@ -1,10 +1,15 @@
-You need to install via marketplace:
-LG Horizon
-Mushroom
-card-mod
-kiosk-mode
+<img src="https://antonboersma.nl/img/ziggo-logo.png"/>
+<h1>Ziggo next mini remote control for Home Assistant</h1>
+<h2>You need to install via marketplace:</h2>
+LG Horizon<br />
+Mushroom<br />
+card-mod<br />
+kiosk-mode<br />
+<br />
+<p>Paste it in the dashboard {}raw configuration editor.<br />
+dashboard - edit - 3 dots right top - </p>
 
-Change the entity id's
-entity: media_player.woonkamer_media_woonkame --> this is my next mini id
-entity_id: media_player.woonkamer_home_theater --> this is my denon reciever for the power button
-with your own id
+<h2>Change the entity id's</h2>
+entity: media_player.woonkamer_media_woonkame --> this is my next mini id<br />
+entity_id: media_player.woonkamer_home_theater --> this is my denon reciever for the power button<br />
+with your own id.
