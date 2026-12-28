@@ -1,0 +1,1451 @@
+title: Ziggo
+kiosk_mode:
+  hide_header: true
+  hide_sidebar: true
+views:
+  - title: Ziggo
+    path: ziggo
+    icon: mdi:television-box
+    type: sections
+    sections:
+      - type: custom:mod-card
+        grid_options:
+          columns: 12
+        card_mod:
+          style: |
+            ha-card {
+              background: #111820;
+              border-radius: 22px;
+              border: 1px solid #293849;
+              padding: 16px;
+              box-shadow: none;
+            }
+        card:
+          type: vertical-stack
+          cards:
+            - type: custom:mod-card
+              card:
+                type: vertical-stack
+                cards:
+                  - type: custom:button-card
+                    name: Remote
+                    label: TV & Recordings
+                    icon: mdi:television
+                    show_label: true
+                    tap_action:
+                      action: none
+                    styles:
+                      card:
+                        - background: transparent
+                        - border: none
+                        - box-shadow: none
+                        - height: 65px
+                      grid:
+                        - grid-template-areas: '"n i" "l i"'
+                        - grid-template-columns: 1fr 50px
+                      name:
+                        - margin-bottom: 10px
+                        - justify-self: start
+                        - font-size: 24px
+                        - font-weight: 700
+                        - color: white
+                      label:
+                        - justify-self: start
+                        - color: '#94a3b8'
+                        - font-size: 12px
+                      icon:
+                        - color: '#6fd3ff'
+                        - width: 32px
+                  - type: custom:button-card
+                    entity: media_player.woonkamer_media_woonkame
+                    name: ZIGGO
+                    label: Entertainment remote
+                    icon: mdi:power
+                    show_icon: false
+                    show_name: false
+                    show_label: true
+                    styles:
+                      card:
+                        - height: 160px
+                        - background-color: '#080f17'
+                        - background-image: url('/local/images/ziggo-logo.jpg')
+                        - background-size: cover
+                        - background-position: center
+                        - background-repeat: no-repeat
+                        - border: 1px solid rgba(140,165,190,0.10)
+                        - border-radius: 17px
+                        - box-shadow: none
+                        - padding: 60px
+                      grid:
+                        - grid-template-areas: '"i" "n" "l"'
+                        - grid-template-rows: 27px 28px 18px
+                      icon:
+                        - color: '#ff626b'
+                        - width: 23px
+                      name:
+                        - color: '#f5f7fa'
+                        - font-size: 17px
+                        - font-weight: 700
+                      label:
+                        - color: '#ffffff'
+                        - font-size: 11px
+                        - padding-top: 40px
+                  - type: custom:button-card
+                    show_name: false
+                    show_icon: false
+                    tap_action:
+                      action: none
+                    styles:
+                      card:
+                        - height: 1px
+                        - background: '#34475b'
+                        - border: none
+                        - border-radius: 0
+                        - box-shadow: none
+                        - padding: 0
+                        - margin: 0
+                  - type: horizontal-stack
+                    cards:
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:power
+                        tap_action:
+                          action: perform-action
+                          perform_action: media_player.toggle
+                          target:
+                            entity_id: media_player.woonkamer_home_theater
+                        name: TV Power
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#ffffff'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: false
+                        icon: mdi:power
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: none
+                            - border: none
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#ff626b'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:power
+                        tap_action:
+                          action: perform-action
+                          perform_action: media_player.toggle
+                          target:
+                            entity_id: media_player.woonkamer_media_woonkame
+                        name: Power
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#ff626b'
+                            - width: 22px
+                  - type: horizontal-stack
+                    cards:
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: false
+                        icon: mdi:power
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: none
+                            - border: none
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#ff626b'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:home
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: MediaTopMenu
+                        name: Home
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: false
+                        icon: mdi:power
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: none
+                            - border: none
+                            - box-shadow: none
+                            - padding: 3px
+                            - margin-top: 15px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#ff626b'
+                            - width: 22px
+                  - type: horizontal-stack
+                    cards:
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: false
+                        tap_action:
+                          action: none
+                        styles:
+                          card:
+                            - height: 1px
+                            - background: '#34475b'
+                            - border: none
+                            - border-radius: 0
+                            - box-shadow: none
+                            - padding: 0
+                            - margin: 0
+                  - type: horizontal-stack
+                    cards:
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:television-guide
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: Guide
+                        name: Guide
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                            - margin-top: 15px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:chevron-up
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: ArrowUp
+                        name: Up
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                            - margin-top: 15px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 500px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:television-play
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: Tv
+                        name: Live TV
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                            - margin-top: 15px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                  - type: horizontal-stack
+                    cards:
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:chevron-left
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: ArrowLeft
+                        name: Left
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 50px
+                      - type: custom:button-card
+                        show_name: true
+                        show_icon: false
+                        name: OK
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: Enter
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:chevron-right
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: ArrowRight
+                        name: Right
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 50px
+                  - type: horizontal-stack
+                    cards:
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:arrow-u-left-top
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: Escape
+                        name: Back
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:chevron-down
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: ArrowDown
+                        name: Down
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 50px
+                      - type: custom:button-card
+                        name: Info
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:dots-horizontal
+                        tap_action:
+                          action: more-info
+                          entity: media_player.woonkamer_media_woonkame
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                  - type: horizontal-stack
+                    cards:
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: false
+                        tap_action:
+                          action: none
+                        styles:
+                          card:
+                            - height: 1px
+                            - background: '#34475b'
+                            - border: none
+                            - border-radius: 0
+                            - box-shadow: none
+                            - padding: 0
+                            - margin: 0
+                  - type: horizontal-stack
+                    cards:
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:volume-plus
+                        tap_action:
+                          action: perform-action
+                          perform_action: media_player.volume_up
+                          target:
+                            entity_id: media_player.woonkamer_home_theater
+                        name: Vol +
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:microphone
+                        tap_action:
+                          action: assist
+                        name: Assist
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#6fd3ff'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:chevron-up
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: ChannelUp
+                        name: CH +
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                  - type: horizontal-stack
+                    cards:
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:volume-minus
+                        tap_action:
+                          action: perform-action
+                          perform_action: media_player.volume_down
+                          target:
+                            entity_id: media_player.woonkamer_home_theater
+                        name: Vol −
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:record
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: MediaRecord
+                        name: Record
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#ff626b'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:chevron-down
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: ChannelDown
+                        name: CH −
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                  - type: horizontal-stack
+                    cards:
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:chevron-double-left
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: MediaRewind
+                        name: Rewind
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:play-pause
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: MediaPlayPause
+                        name: Play / Pause
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: true
+                        icon: mdi:chevron-double-right
+                        tap_action:
+                          action: perform-action
+                          perform_action: lghorizon.remote_key_press
+                          data:
+                            entity_id: media_player.woonkamer_media_woonkame
+                            remote_key: MediaFastForward
+                        name: Forward
+                        show_state: false
+                        show_label: false
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: '#2a394b'
+                            - border: 1px solid rgba(160,185,210,0.05)
+                            - box-shadow: none
+                            - padding: 3px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#e5edf5'
+                            - width: 22px
+                  - type: horizontal-stack
+                    cards:
+                      - type: custom:button-card
+                        show_name: false
+                        show_icon: false
+                        tap_action:
+                          action: none
+                        styles:
+                          card:
+                            - height: 1px
+                            - background: '#34475b'
+                            - border: none
+                            - border-radius: 0
+                            - box-shadow: none
+                            - padding: 0
+                            - margin: 0
+                  - type: horizontal-stack
+                    cards:
+                      - type: custom:button-card
+                        name: Ziggo · Woonkamer
+                        icon: mdi:circle-small
+                        show_name: true
+                        show_icon: true
+                        tap_action:
+                          action: none
+                        styles:
+                          card:
+                            - height: 48px
+                            - border-radius: 13px
+                            - background: none
+                            - border: none
+                            - box-shadow: none
+                            - padding: 3px
+                          grid:
+                            - grid-template-areas: '"i n"'
+                            - grid-template-columns: 22px auto
+                            - grid-template-rows: 1fr
+                            - justify-content: left
+                            - align-items: left
+                            - column-gap: 4px
+                          name:
+                            - color: '#f0f4f8'
+                            - font-size: 12px
+                            - font-weight: '500'
+                          icon:
+                            - color: '#39d49b'
+                            - width: 50px
+      - type: custom:mod-card
+        grid_options:
+          columns: 12
+        card_mod:
+          style: |
+            ha-card {
+              background: #111820;
+              border-radius: 22px;
+              border: 1px solid #293849;
+              padding: 16px;
+              box-shadow: none;
+            }
+        card:
+          type: vertical-stack
+          cards:
+            - type: custom:button-card
+              name: Quick Access
+              label: Streaming & Sport
+              icon: mdi:television
+              show_label: true
+              tap_action:
+                action: none
+              styles:
+                card:
+                  - background: transparent
+                  - border: none
+                  - box-shadow: none
+                  - height: 65px
+                grid:
+                  - grid-template-areas: '"n i" "l i"'
+                  - grid-template-columns: 1fr 50px
+                name:
+                  - margin-bottom: 10px
+                  - justify-self: start
+                  - font-size: 24px
+                  - font-weight: 700
+                  - color: white
+                label:
+                  - justify-self: start
+                  - color: '#94a3b8'
+                  - font-size: 12px
+                icon:
+                  - color: '#6fd3ff'
+                  - width: 32px
+            - type: media-control
+              entity: media_player.woonkamer_media_woonkame
+            - type: custom:button-card
+              show_name: false
+              show_icon: false
+              tap_action:
+                action: none
+              styles:
+                card:
+                  - height: 1px
+                  - background: '#34475b'
+                  - border: none
+                  - border-radius: 0
+                  - box-shadow: none
+                  - padding: 0
+                  - margin: 0
+            - type: custom:button-card
+              name: NETFLIX
+              show_icon: false
+              tap_action:
+                action: call-service
+                service: script.turn_on
+                target:
+                  entity_id: script.ziggo_kanaal
+                service_data:
+                  variables:
+                    kanaal: '150'
+              styles:
+                card:
+                  - background: '#080f17'
+                  - height: 80px
+                  - border-radius: 14px
+                  - border: 1px solid
+                  - box-shadow: none
+                name:
+                  - color: '#E50914'
+                  - font-size: 32px
+                  - font-weight: 900
+                  - letter-spacing: 4px
+            - type: grid
+              columns: 2
+              square: false
+              cards:
+                - type: custom:button-card
+                  name: ESPN 1
+                  label: Kanaal 421
+                  show_label: true
+                  show_icon: false
+                  tap_action:
+                    action: call-service
+                    service: script.turn_on
+                    target:
+                      entity_id: script.ziggo_kanaal
+                    service_data:
+                      variables:
+                        kanaal: '421'
+                  styles:
+                    card:
+                      - background: '#2a394b'
+                      - height: 76px
+                      - border-radius: 12px
+                      - border: 1px solid
+                      - box-shadow: none
+                    name:
+                      - color: '#ff4149'
+                      - font-size: 25px
+                      - font-weight: 900
+                      - font-style: italic
+                    label:
+                      - color: '#94a3b8'
+                      - font-size: 11px
+                - type: custom:button-card
+                  name: ESPN 2
+                  label: Kanaal 422
+                  show_label: true
+                  show_icon: false
+                  tap_action:
+                    action: call-service
+                    service: script.turn_on
+                    target:
+                      entity_id: script.ziggo_kanaal
+                    service_data:
+                      variables:
+                        kanaal: '422'
+                  styles:
+                    card:
+                      - background: '#2a394b'
+                      - height: 76px
+                      - border-radius: 12px
+                      - border: 1px solid
+                      - box-shadow: none
+                    name:
+                      - color: '#ff4149'
+                      - font-size: 25px
+                      - font-weight: 900
+                      - font-style: italic
+                    label:
+                      - color: '#94a3b8'
+                      - font-size: 11px
+                - type: custom:button-card
+                  name: ESPN 3
+                  label: Kanaal 423
+                  show_label: true
+                  show_icon: false
+                  tap_action:
+                    action: call-service
+                    service: script.turn_on
+                    target:
+                      entity_id: script.ziggo_kanaal
+                    service_data:
+                      variables:
+                        kanaal: '423'
+                  styles:
+                    card:
+                      - background: '#2a394b'
+                      - height: 76px
+                      - border-radius: 12px
+                      - border: 1px solid
+                      - box-shadow: none
+                    name:
+                      - color: '#ff4149'
+                      - font-size: 25px
+                      - font-weight: 900
+                      - font-style: italic
+                    label:
+                      - color: '#94a3b8'
+                      - font-size: 11px
+                - type: custom:button-card
+                  name: ESPN 4
+                  label: Kanaal 424
+                  show_label: true
+                  show_icon: false
+                  tap_action:
+                    action: call-service
+                    service: script.turn_on
+                    target:
+                      entity_id: script.ziggo_kanaal
+                    service_data:
+                      variables:
+                        kanaal: '424'
+                  styles:
+                    card:
+                      - background: '#2a394b'
+                      - height: 76px
+                      - border-radius: 12px
+                      - border: 1px solid
+                      - box-shadow: none
+                    name:
+                      - color: '#ff4149'
+                      - font-size: 25px
+                      - font-weight: 900
+                      - font-style: italic
+                    label:
+                      - color: '#94a3b8'
+                      - font-size: 11px
+            - type: custom:button-card
+              show_name: false
+              show_icon: false
+              tap_action:
+                action: none
+              styles:
+                card:
+                  - height: 1px
+                  - background: '#34475b'
+                  - border: none
+                  - border-radius: 0
+                  - box-shadow: none
+                  - padding: 0
+                  - margin: 0
+            - type: horizontal-stack
+              cards:
+                - type: custom:button-card
+                  show_name: true
+                  show_icon: false
+                  name: '1'
+                  tap_action:
+                    action: perform-action
+                    perform_action: lghorizon.remote_key_press
+                    data:
+                      entity_id: media_player.woonkamer_media_woonkame
+                      remote_key: '1'
+                  show_state: false
+                  show_label: false
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: '#2a394b'
+                      - border: 1px solid rgba(160,185,210,0.05)
+                      - box-shadow: none
+                      - padding: 3px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 20px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#e5edf5'
+                      - width: 22px
+                - type: custom:button-card
+                  show_name: true
+                  show_icon: false
+                  name: '2'
+                  tap_action:
+                    action: perform-action
+                    perform_action: lghorizon.remote_key_press
+                    data:
+                      entity_id: media_player.woonkamer_media_woonkame
+                      remote_key: '2'
+                  show_state: false
+                  show_label: false
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: '#2a394b'
+                      - border: 1px solid rgba(160,185,210,0.05)
+                      - box-shadow: none
+                      - padding: 3px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 20px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#e5edf5'
+                      - width: 22px
+                - type: custom:button-card
+                  show_name: true
+                  show_icon: false
+                  name: '3'
+                  tap_action:
+                    action: perform-action
+                    perform_action: lghorizon.remote_key_press
+                    data:
+                      entity_id: media_player.woonkamer_media_woonkame
+                      remote_key: '3'
+                  show_state: false
+                  show_label: false
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: '#2a394b'
+                      - border: 1px solid rgba(160,185,210,0.05)
+                      - box-shadow: none
+                      - padding: 3px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 20px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#e5edf5'
+                      - width: 22px
+            - type: horizontal-stack
+              cards:
+                - type: custom:button-card
+                  show_name: true
+                  show_icon: false
+                  name: '4'
+                  tap_action:
+                    action: perform-action
+                    perform_action: lghorizon.remote_key_press
+                    data:
+                      entity_id: media_player.woonkamer_media_woonkame
+                      remote_key: '4'
+                  show_state: false
+                  show_label: false
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: '#2a394b'
+                      - border: 1px solid rgba(160,185,210,0.05)
+                      - box-shadow: none
+                      - padding: 3px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 20px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#e5edf5'
+                      - width: 22px
+                - type: custom:button-card
+                  show_name: true
+                  show_icon: false
+                  name: '5'
+                  tap_action:
+                    action: perform-action
+                    perform_action: lghorizon.remote_key_press
+                    data:
+                      entity_id: media_player.woonkamer_media_woonkame
+                      remote_key: '5'
+                  show_state: false
+                  show_label: false
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: '#2a394b'
+                      - border: 1px solid rgba(160,185,210,0.05)
+                      - box-shadow: none
+                      - padding: 3px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 20px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#e5edf5'
+                      - width: 22px
+                - type: custom:button-card
+                  show_name: true
+                  show_icon: false
+                  name: '6'
+                  tap_action:
+                    action: perform-action
+                    perform_action: lghorizon.remote_key_press
+                    data:
+                      entity_id: media_player.woonkamer_media_woonkame
+                      remote_key: '6'
+                  show_state: false
+                  show_label: false
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: '#2a394b'
+                      - border: 1px solid rgba(160,185,210,0.05)
+                      - box-shadow: none
+                      - padding: 3px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 20px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#e5edf5'
+                      - width: 22px
+            - type: horizontal-stack
+              cards:
+                - type: custom:button-card
+                  show_name: true
+                  show_icon: false
+                  name: '7'
+                  tap_action:
+                    action: perform-action
+                    perform_action: lghorizon.remote_key_press
+                    data:
+                      entity_id: media_player.woonkamer_media_woonkame
+                      remote_key: '7'
+                  show_state: false
+                  show_label: false
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: '#2a394b'
+                      - border: 1px solid rgba(160,185,210,0.05)
+                      - box-shadow: none
+                      - padding: 3px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 20px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#e5edf5'
+                      - width: 22px
+                - type: custom:button-card
+                  show_name: true
+                  show_icon: false
+                  name: '8'
+                  tap_action:
+                    action: perform-action
+                    perform_action: lghorizon.remote_key_press
+                    data:
+                      entity_id: media_player.woonkamer_media_woonkame
+                      remote_key: '8'
+                  show_state: false
+                  show_label: false
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: '#2a394b'
+                      - border: 1px solid rgba(160,185,210,0.05)
+                      - box-shadow: none
+                      - padding: 3px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 20px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#e5edf5'
+                      - width: 22px
+                - type: custom:button-card
+                  show_name: true
+                  show_icon: false
+                  name: '9'
+                  tap_action:
+                    action: perform-action
+                    perform_action: lghorizon.remote_key_press
+                    data:
+                      entity_id: media_player.woonkamer_media_woonkame
+                      remote_key: '9'
+                  show_state: false
+                  show_label: false
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: '#2a394b'
+                      - border: 1px solid rgba(160,185,210,0.05)
+                      - box-shadow: none
+                      - padding: 3px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 20px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#e5edf5'
+                      - width: 22px
+            - type: horizontal-stack
+              cards:
+                - type: custom:button-card
+                  show_name: true
+                  show_icon: true
+                  icon: >-
+                    [[[ return entity.attributes.is_volume_muted ?
+                    'mdi:volume-off' : 'mdi:volume-high'; ]]]
+                  entity: media_player.woonkamer_home_theater
+                  show_state: false
+                  tap_action:
+                    action: perform-action
+                    perform_action: media_player.volume_mute
+                    target:
+                      entity_id: media_player.woonkamer_home_theater
+                    data:
+                      is_volume_muted: '[[[ return !entity.attributes.is_volume_muted; ]]]'
+                  name: Mute
+                  show_label: false
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: '#2a394b'
+                      - border: 1px solid rgba(160,185,210,0.05)
+                      - box-shadow: none
+                      - padding: 3px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 12px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#e5edf5'
+                      - width: 22px
+                - type: custom:button-card
+                  show_name: true
+                  show_icon: false
+                  name: '0'
+                  tap_action:
+                    action: perform-action
+                    perform_action: lghorizon.remote_key_press
+                    data:
+                      entity_id: media_player.woonkamer_media_woonkame
+                      remote_key: '0'
+                  show_state: false
+                  show_label: false
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: '#2a394b'
+                      - border: 1px solid rgba(160,185,210,0.05)
+                      - box-shadow: none
+                      - padding: 3px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 20px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#e5edf5'
+                      - width: 22px
+                - type: custom:button-card
+                  show_name: true
+                  show_icon: true
+                  icon: mdi:import
+                  tap_action:
+                    action: more-info
+                    entity: media_player.woonkamer_home_theater
+                  name: Input
+                  show_state: false
+                  show_label: false
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: '#2a394b'
+                      - border: 1px solid rgba(160,185,210,0.05)
+                      - box-shadow: none
+                      - padding: 3px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 12px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#e5edf5'
+                      - width: 22px
+            - type: custom:button-card
+              show_name: false
+              show_icon: false
+              tap_action:
+                action: none
+              styles:
+                card:
+                  - height: 1px
+                  - background: '#34475b'
+                  - border: none
+                  - border-radius: 0
+                  - box-shadow: none
+                  - padding: 0
+                  - margin: 0
+            - type: horizontal-stack
+              cards:
+                - type: custom:button-card
+                  name: Ziggo · Woonkamer
+                  icon: mdi:circle-small
+                  show_name: true
+                  show_icon: true
+                  tap_action:
+                    action: none
+                  styles:
+                    card:
+                      - height: 48px
+                      - border-radius: 13px
+                      - background: none
+                      - border: none
+                      - box-shadow: none
+                      - padding: 3px
+                    grid:
+                      - grid-template-areas: '"i n"'
+                      - grid-template-columns: 22px auto
+                      - grid-template-rows: 1fr
+                      - justify-content: left
+                      - align-items: left
+                      - column-gap: 4px
+                    name:
+                      - color: '#f0f4f8'
+                      - font-size: 12px
+                      - font-weight: '500'
+                    icon:
+                      - color: '#39d49b'
+                      - width: 50px
+    card_mod:
+      style: |
+        #root {
+          gap: 12px !important;
+          padding: 14px !important;
+          max-width: 480px;
+          margin: 0 auto;
+        }
+        #root > * { margin: 0 !important; }
+        :host {
+          background: #0b121a !important;
+          --primary-text-color: #f3f6fa;
+          --secondary-text-color: #9aa8b6;
+        }
+    max_columns: 2
+    cards: []
